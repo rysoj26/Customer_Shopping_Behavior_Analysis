@@ -3,7 +3,7 @@
 An end-to-end data analysis project focused on understanding customer purchasing behavior, product performance, subscription patterns, and sales trends using **Python, PostgreSQL, SQL, and Power BI**.
 
 ## Dashboard Preview
-![Dashboard Preview](customer_behavior_dashboard.png)
+![Dashboard Preview](Customer_Behavior_dashboard.png)
 
 The interactive Power BI dashboard provides an overview of customer behavior through key performance indicators, category analysis, age-group analysis, subscription status, and interactive filters.
 
