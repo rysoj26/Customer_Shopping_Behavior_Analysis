@@ -1,6 +1,6 @@
 # Customer_Shopping_Behavior_Analysis
 
-An end-to-end data analysis project focused on understanding customer purchasing behavior, product performance, subscription patterns, and sales trends using **Python, PostgreSQL, SQL, and Power BI**.
+An end-to-end data analysis project focused on understanding customer purchasing behavior, product performance, subscription patterns, and sales trends using **Python, Postgres SQL, SQL, and Power BI**.
 
 ## Dashboard Preview
 ![Dashboard Preview](Customer_Behavior_dashboard.PNG)
